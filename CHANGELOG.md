@@ -1,0 +1,5 @@
+# Changelog — Leaseweb for MyBill
+
+## 1.0.0 — 2026-12-10
+
+- First release published to the MyBill App Store.
